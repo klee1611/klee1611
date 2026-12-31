@@ -12,7 +12,7 @@ I build AI agents you can trust with real actions. The model suggests, the syste
 
 Sole inventor of one granted US patent and one pending US patent application, both assigned to HTC.
 
-- [US12794845B2](https://patents.google.com/patent/US12794845B2/en) (granted November 2026): sends fewer position updates in shared virtual spaces based on the zones users are in.
+- [US12794845B2](https://patents.google.com/patent/US12794845B2/en): sends fewer position updates in shared virtual spaces based on the zones users are in.
   Internal experiments showed 85% fewer position messages.
 - [US20250363378A1](https://patents.google.com/patent/US20250363378A1/en) (pending): uses reinforcement learning to manage position information based on what each user can see.
 
