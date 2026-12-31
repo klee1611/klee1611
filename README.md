@@ -1,148 +1,38 @@
-<h1 align="center">⚡ Kuo-Hsiu (Kourtney), Lee ⚡ </h1>
-<h3 align="center">An analytical and inventive Senior Developer & Systems Architect based in Toronto, ON.</h3>
+# Kuo-Hsiu (Kourtney) Lee
 
-### High-Performance Distributed Systems · Applied AI · Patentable R&D
+**Senior Backend & Applied AI Engineer**
 
-Welcome to my GitHub. I build agentic AI systems — RAG pipelines, MCP-based agents, and identity-aware model gateways — on a foundation of 7+ years in high-performance distributed backends. Most of what
-I find interesting sits at the boundary: the point where a model demo has to survive real latency, real cost, and real users.
+I design the system, then I build it.
 
-### 🔬 What I Have Done
-* **Scale Through Software:** Breaking hardware concurrency limits via multi-worker paradigms and asynchronous event-driven architectures.
-* **Algorithmic R&D:** Invented and patented machine learning (Reinforcement Learning) for distributed network routing to optimize spatial occlusion and slash egress bandwidth.
-* **Core AI Backend:** Bridging real-time streaming protocols with AI inference engines without compromising system stability at an enterprise scale.
+I have spent 7+ years designing and building backend systems at HTC VIVERSE, HTC VIVE and Synology. At HTC VIVERSE, I redesigned the WebRTC core around multiple workers, raising capacity from 300 to 4,500+ concurrent streams per event. At HTC VIVE, I moved the backend from Flask to async FastAPI and cut API response time by 85%. The open-source template I wrote, [cookiecutter-fastapi-mongo](https://github.com/klee1611/cookiecutter-fastapi-mongo), became the backend standard there.
 
----
+I build AI agents you can trust with real actions. The model suggests, the system checks, and a person approves anything that can't be undone.
 
-### 🚀 Featured Work & Open Source Initiatives
+## Patents
 
-**[Iron Counsel](https://github.com/klee1611/iron-counsel)** — *Bilingual RAG service*
+Sole inventor of one granted US patent and one pending US patent application, both assigned to HTC.
 
-LLaMA 3.3 70B grounded in a 24k-document corpus. Embedding inference runs locally via ONNX against
-Firestore native KNN search (384-dimensional embeddings), removing per-query API cost and an external dependency from the request
-path. Fully Terraformed on GCP; GitHub Actions deploys through Workload Identity Federation, so no
-credentials are stored in CI.
+- US 12,794,845 B2 (granted November 2026): sends fewer position updates in shared virtual spaces based on the zones users are in.
+  Internal experiments showed 85% fewer position messages.
+- US 2025/0363378 A1 (pending): uses reinforcement learning to manage position information based on what each user can see.
 
-`Python` `FastAPI` `LangChain` `Cloud Run` `Terraform`
+## Selected projects
 
-**[AuroraPath](https://github.com/klee1611/AuroraPath)** — *Agent identity & authorization*
+### [Retcon](https://github.com/klee1611/retcon): a memory firewall and undo button for AI agents
+Retcon checks every memory write, quarantines the ones that fail, and can roll memory back. Preliminary, not yet merged: In a preliminary phase 1 evaluation, successful memory-poisoning attacks fell from 24/24 to 6/24 with Retcon on. Retcon wrongly quarantined 8 of 12 normal memories, and both extraction attacks still succeeded (2/2). Built with LangGraph and MongoDB Atlas.
 
-An LLM orchestrator running under its own machine-to-machine credential, separate from user
-authentication (Auth0). Every agent action is traceable to both principals, and the agent credential
-can be rotated or revoked without disrupting a single user session. Per-user quota is enforced in
-Redis, keyed on hashed identity claims.
+### [Peak Season](https://github.com/klee1611/peak-season): where autumn leaves and cherry blossoms are at their peak, for $0/month
+An open model, Gemma, judges public nature photos on free GitHub Actions and shows which nearby places are at their seasonal peak.
+It matched human labels 81% of the time on photos it had not seen.
 
-`Next.js` `Auth0` `Gemini` `Redis`
+### [Mumble](https://github.com/klee1611/mumble): voice memos that sort themselves overnight
+Record voice memos during the day. Overnight, open models turn them into to-dos, calendar events and notes.
+In a demo week, 9 memos became 16 to-dos, events and notes.
 
-**[HackathonSniper](https://github.com/klee1611/HackathonSniper)** — *Autonomous discovery agent*
+### [Unhaunt](https://github.com/klee1611/unhaunt): finds the online accounts you forgot, and asks before deleting anything
+Unhaunt finds forgotten accounts from Gmail headers and sends a deletion request only after you sign in again to approve it.
+It won Best Use of Ultramarine in the Hacktoberfest 2026 Open-Source AI Challenge.
 
-Searches, evaluates, and stores results through the Model Context Protocol. Tool servers run as
-isolated child processes over JSON-RPC, with Zod-validated schemas and an environment-driven factory
-that keeps the test suite free of external dependencies.
+## Elsewhere
 
-`TypeScript` `MCP` `Groq` `Jest`
-
-**[PantryLens](https://github.com/klee1611/PantryLens)** — *Edge-proxied vision PWA*
-
-Photos of your fridge in, a streamed recipe out. Images are compressed client-side before an opaque
-Edge Function proxies them to the model — API keys and system prompts never reach the browser.
-Upstash Redis handles sliding-window rate limiting; SSE streams tokens back progressively.
-
-`Next.js` `React 19` `Vercel Edge` `Gemma` `Upstash`
-
-**[cookiecutter-fastapi-mongo](https://github.com/klee1611/cookiecutter-fastapi-mongo)** — *15 ⭐ · adopted as an enterprise standard*
-
-A high-performance, production-ready RESTful async microservice template (FastAPI, Motor, uv) with layered architecture, full CRUD test coverage, and Docker support. Written to solve a recurring I/O bottleneck; designed as a foundational backend standard for highly concurrent environments.
-
-`Python` `FastAPI` `MongoDB` `pytest`
-
----
-
-### 🧠 Patents & Intellectual Property
-* **US-20250363378-A1:** Invented a distributed network routing architecture utilizing Reinforcement Learning to evaluate spatial occlusion dynamically.
-* **US-20250240262-A1:** Engineered network optimization algorithms (Zone-based message culling, dead reckoning) that successfully slashed distributed system network egress bandwidth by up to 80%.
-
----
-
-### 🛠️ Technical Stack & Infrastructure
-
-**AI & LLM** — RAG · MCP · Agent Orchestration · Vector Search & Embeddings · LangChain · Groq · Anthropic · OpenAI · Gemini/Gemma · Local & Hybrid Inference
-
-**Languages** — Python · Go · C++ · TypeScript · Elixir · SQL
-
-**Architecture** — Distributed Systems · Event-Driven · Microservices · DDD (Domain-Driven Design) · BFF (Backend-For-Frontend)
-
-**Data** — PostgreSQL · MongoDB · Redis · Firestore · MySQL · LangChain
-
-**Framework** - FastAPI · Node.js · Gin
-
-**Infrastructure** — AWS · GCP · Vercel · Docker · Kubernetes · Terraform · WebRTC · gRPC
-
-<p align="center">
-  <!-- Languages -->
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Golang">
-  <img src="https://img.shields.io/badge/Elixir-4B275F?style=for-the-badge&logo=elixir&logoColor=white" alt="Elixir">
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
-  <br>
-  <!-- Frameworks & Tools -->
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
-  <img src="https://img.shields.io/badge/Gin-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Gin">
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
-  <br>
-  <!-- Databases -->
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-  <img src="https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB">
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis">
-  <img src="https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
-  <br>
-  <!-- Cloud & DevOps -->
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" alt="AWS">
-  <img src="https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
-  <img src="https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white" alt="Terraform">
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" alt="Jenkins">
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel">
-  <br>
-  <!-- Others -->
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
-  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC">
-</p>
-
----
-
-### Blogs posts
-<!-- BLOG-POST-LIST:START -->
-- [Common Components in System Design](https://klee1611.github.io/posts/common-components-system-design.html)
-- [PantryLens | Edge-Routed AI Vision PWA](https://klee1611.github.io/projects/pantry-lens.html)
-- [AuroraPath | Secure AI Routing Web Application](https://klee1611.github.io/projects/aurora-path.html)
-- [Hackathon Sniper | Autonomous Discovery AI Agent](https://klee1611.github.io/projects/hackathon-sniper.html)
-- [Beyond the Wall: Building a Low-Cost, High-Efficiency Cloud RAG Application with Firestore Vector Search](https://klee1611.github.io/posts/build-rag-system-firestore-vector-search-iron-counsel.html)
-<!-- BLOG-POST-LIST:END -->
-
----
-
-### Top Languages
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=klee1611&exclude_repo=klee1611.github.io&layout=compact&theme=calm&show_icons=true&locale=en" alt="Top langs" />
-</p>
-
-### GitHub Stats
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api/?username=klee1611&show_icons=true&theme=calm&rank_icon=github&include_all_commits=true&custom_title=Kourtney%27s+Stats&disable_animations=true&number_format=long&show=prs_merged_percentage,prs_reviewed" alt="github stats" />
-</p>
-
----
-
-### 📫 Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kuo-hsiu-lee)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kourtneylee1611@gmail.com)
-[![Website](https://img.shields.io/badge/Website-222222?style=for-the-badge&logo=github&logoColor=white)](https://klee1611.github.io)
-
-
+[LinkedIn](https://www.linkedin.com/in/kuo-hsiu-lee/) · [Portfolio](https://klee1611.github.io/) · [DEV](https://dev.to/kourtneylee1611) · [X](https://x.com/KourtneyLee1611)
