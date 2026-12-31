@@ -2,46 +2,24 @@
 
 **Senior Backend & Applied AI Engineer**
 
-I design the system, then I build it.
+I design the system, then I build it, for production and hackathons.
 
-I have spent 7+ years designing and building backend systems at HTC VIVERSE, HTC VIVE and Synology. At HTC VIVERSE, I redesigned the WebRTC core around multiple workers, raising capacity from 300 to 4,500+ concurrent streams per event. At HTC VIVE, I moved the backend from Flask to async FastAPI and cut API response time by 85%. The open-source template I wrote, [cookiecutter-fastapi-mongo](https://github.com/klee1611/cookiecutter-fastapi-mongo), became the backend standard there.
+## What I've built in production
 
-I build AI agents you can trust with real actions. The model suggests, the system checks, and a person approves anything that can't be undone.
+I've spent 7+ years designing and building backend systems at HTC VIVERSE, HTC VIVE and Synology. At HTC VIVERSE, the WebRTC core, the real-time streaming layer behind its 3D virtual worlds, hit a single-core CPU limit. I redesigned it to run across multiple workers, taking a single event from 300 to 4,500+ concurrent streams. At HTC VIVE, I moved the backend from Flask to async FastAPI and cut API response time by 85%. The open-source template I wrote along the way, [cookiecutter-fastapi-mongo](https://github.com/klee1611/cookiecutter-fastapi-mongo), became HTC VIVE's backend standard. I'm also the sole inventor of one granted US patent, [US12794845B2](https://patents.google.com/patent/US12794845B2/en), and one pending US patent application, [US20250363378A1](https://patents.google.com/patent/US20250363378A1/en), both on position updates in shared virtual spaces and both assigned to HTC.
 
-## Patents
+## AI projects I've built
 
-Sole inventor of one granted US patent and one pending US patent application, both assigned to HTC.
+Since late 2025, I've been building AI projects, most of them for hackathons and developer challenges.
 
-- [US12794845B2](https://patents.google.com/patent/US12794845B2/en): sends fewer position updates in shared virtual spaces based on the zones users are in.
-  Internal experiments showed 85% fewer position messages.
-- [US20250363378A1](https://patents.google.com/patent/US20250363378A1/en) (pending): uses reinforcement learning to manage position information based on what each user can see.
+[Unhaunt](https://github.com/klee1611/unhaunt) finds the online accounts you've forgotten by reading your Gmail headers. In my tests, the model sometimes wanted to delete accounts I still use. That's why my agents follow one rule: the model suggests, the system checks, and a person approves anything that can't be undone. In Unhaunt, no deletion request goes out until you sign in again to approve it. It won Best Use of Ultramarine in the Hacktoberfest 2026 Open-Source AI Challenge.
 
-## Selected projects
+I also built projects around everyday questions. Where are autumn leaves or cherry blossoms at their peak near you? [Peak Season](https://github.com/klee1611/peak-season) answers that by having Gemma, an open AI model, judge public nature photos on free GitHub Actions. What can you cook with what's in the fridge? [PantryLens](https://github.com/klee1611/PantryLens) turns a photo into a recipe. I entered both in developer challenges.
 
-### [Retcon](https://github.com/klee1611/retcon): a memory firewall and undo button for AI agents
-Retcon checks every memory write, quarantines the ones that fail, and can roll memory back. Preliminary, not yet merged: In a preliminary phase 1 evaluation, successful memory-poisoning attacks fell from 24/24 to 6/24 with Retcon on. Retcon wrongly quarantined 8 of 12 normal memories, and both extraction attacks still succeeded (2/2). Built with LangGraph and MongoDB Atlas.
+## What I'm exploring now
 
-### [Peak Season](https://github.com/klee1611/peak-season): where autumn leaves and cherry blossoms are at their peak, for $0/month
-An open model, Gemma, judges public nature photos on free GitHub Actions and shows which nearby places are at their seasonal peak.
-It matched human labels 81% of the time on photos it had not seen.
+I started [Retcon](https://github.com/klee1611/retcon) at MongoDB's Agents in Context hackathon, and I'm still building it. An AI agent with long-term memory remembers what it reads, so a product review can quietly change where your refunds go. Retcon checks every memory before it's saved and can roll memory back to any point. I'm running early evaluations; the work is preliminary. Next, I'm growing it into a fuller context layer for agents: removing duplicate memories, resolving stale and conflicting ones, fitting retrieval into a token budget, and compressing and retiring old context, with each step measured on the same evaluation before and after.
 
-### [Mumble](https://github.com/klee1611/mumble): voice memos that sort themselves overnight
-Record voice memos during the day. Overnight, open models turn them into to-dos, calendar events and notes.
-In a demo week, 9 memos became 16 to-dos, events and notes.
+Agent memory is where I want to keep going: an agent you can trust with real actions also needs memory you can trust.
 
-### [Unhaunt](https://github.com/klee1611/unhaunt): finds the online accounts you forgot, and asks before deleting anything
-Unhaunt finds forgotten accounts from Gmail headers and sends a deletion request only after you sign in again to approve it.
-It won Best Use of Ultramarine in the Hacktoberfest 2026 Open-Source AI Challenge.
-
-## AI apps I built for developer challenges and hackathons
-
-In 2026, I entered eight developer challenges and hackathons. Some of the AI apps I built for them:
-
-- [PantryLens](https://github.com/klee1611/PantryLens), DEV Google Gemma 4 challenge: turns a photo of a fridge or pantry into a recipe. Gemma, an open AI model, identifies the ingredients.
-- [AuroraPath](https://github.com/klee1611/AuroraPath), DEV Earth Day Weekend Challenge: an aurora dashboard that plans low-carbon routes to see the northern lights.
-- [Maple Route](https://github.com/klee1611/maple-route), DEV Sanity Challenge: answers Canadian immigration questions from official pages and checks each claim against its source.
-- [HackathonSniper](https://github.com/klee1611/HackathonSniper): an AI agent that finds and evaluates hackathons and developer events. I entered it in DEV's Notion MCP Challenge; MCP is a standard for connecting AI to tools.
-
-## Elsewhere
-
-[LinkedIn](https://www.linkedin.com/in/kuo-hsiu-lee/) · [Portfolio](https://klee1611.github.io/) · [DEV](https://dev.to/kourtneylee1611) · [X](https://x.com/KourtneyLee1611)
+I'm always happy to talk about agent memory, backend systems, or whatever you're building. Find me on [LinkedIn](https://www.linkedin.com/in/kuo-hsiu-lee/) or [X](https://x.com/kourtneylee1611), or see more on [DEV](https://dev.to/kourtneylee1611) and my [portfolio](https://klee1611.github.io/).
