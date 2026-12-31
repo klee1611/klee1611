@@ -33,6 +33,15 @@ In a demo week, 9 memos became 16 to-dos, events and notes.
 Unhaunt finds forgotten accounts from Gmail headers and sends a deletion request only after you sign in again to approve it.
 It won Best Use of Ultramarine in the Hacktoberfest 2026 Open-Source AI Challenge.
 
+## AI apps I built for developer challenges and hackathons
+
+In 2026, I entered eight developer challenges and hackathons. Some of the AI apps I built for them:
+
+- [PantryLens](https://github.com/klee1611/PantryLens), DEV Google Gemma 4 challenge: turns a photo of a fridge or pantry into a recipe. Gemma, an open AI model, identifies the ingredients.
+- [AuroraPath](https://github.com/klee1611/AuroraPath), DEV Earth Day Weekend Challenge: an aurora dashboard that plans low-carbon routes to see the northern lights.
+- [Maple Route](https://github.com/klee1611/maple-route), DEV Sanity Challenge: answers Canadian immigration questions from official pages and checks each claim against its source.
+- [HackathonSniper](https://github.com/klee1611/HackathonSniper): an AI agent that finds and evaluates hackathons and developer events. I entered it in DEV's Notion MCP Challenge; MCP is a standard for connecting AI to tools.
+
 ## Elsewhere
 
 [LinkedIn](https://www.linkedin.com/in/kuo-hsiu-lee/) · [Portfolio](https://klee1611.github.io/) · [DEV](https://dev.to/kourtneylee1611) · [X](https://x.com/KourtneyLee1611)
